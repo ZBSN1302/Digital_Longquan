@@ -198,11 +198,3 @@ Digital Longquan is an independent digital reconstruction project.
 欢迎通过 GitHub Issues 提交问题、建议及项目改进意见。
 
 ---
-
-\<p align="center">\
-&#x20; \<strong>Digital Longquan\</strong>\
-&#x20; \<br/>\
-&#x20; Reconstructing Reality in a Digital World.\
-&#x20; \<br/>\
-&#x20; \<sub>数字化校园 · 数字孪生 · 高精度三维重建\</sub>\
-\</p>
