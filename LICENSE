@@ -1,0 +1,181 @@
+# Digital Longquan Non-Commercial Open-Source License (DL-NCOSL)
+
+**Version 1.0**
+
+Copyright (c) 2026 ZBSN_1302
+
+All rights reserved.
+
+## 1. Definitions
+
+For the purposes of this License:
+
+- **Software** means all source code, scripts, models, assets, documentation, configurations, and other materials distributed with this project.
+- **Derivative Works** means any modified, adapted, translated, or extended versions of the Software.
+- **Commercial Use** means any use intended primarily for commercial advantage or monetary compensation, including selling, licensing for a fee, paid services, and commercial deployment.
+- **Source Code** means the preferred form of the Software for making modifications.
+
+## 2. Permissions
+
+Subject to the terms and conditions of this License, the copyright holder grants you a worldwide, royalty-free, non-exclusive, non-transferable license to:
+
+1. Use the Software for personal, educational, and research purposes.
+2. Study and modify the Software.
+3. Distribute original or modified copies for non-commercial purposes.
+4. Create and distribute Derivative Works, provided that all applicable requirements of this License are followed.
+
+## 3. Restrictions
+
+You may NOT:
+
+1. Use the Software or any Derivative Works for Commercial Use without prior written permission from the copyright holder.
+2. Distribute closed-source Derivative Works.
+3. Distribute modified versions without providing their corresponding complete Source Code.
+4. Remove or alter copyright notices, attribution, or this License.
+5. Re-license the Software or Derivative Works under terms that conflict with this License.
+
+## 4. Source Code Disclosure
+
+If you modify, adapt, or extend the Software:
+
+1. You must make the corresponding Source Code available when distributing or publicly providing the modified version.
+2. You must provide the source code of modifications when offering the Software or Derivative Works as a network-accessible service.
+3. All Derivative Works must remain subject to this License.
+4. You must clearly identify significant modifications.
+
+## 5. Attribution
+
+Any redistribution of the Software or Derivative Works must:
+
+1. Preserve the original copyright notice.
+2. Include a copy of this License.
+3. Clearly identify the original project and its author.
+4. Clearly indicate whether modifications have been made.
+
+## 6. Third-Party Materials
+
+Third-party libraries, assets, tools, and other components included in or used by the Software may be subject to their own licenses.
+
+This License does not override or replace the licenses governing those third-party materials.
+
+## 7. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+## 8. Termination
+
+Any violation of this License automatically terminates the permissions granted under it.
+
+Upon termination, you must cease all activities authorized by this License unless your permissions are reinstated by the copyright holder.
+
+## 9. Additional Permissions
+
+The copyright holder may grant additional permissions or exceptions in writing.
+
+Any Commercial Use requires explicit prior written authorization from the copyright holder.
+
+## 10. Governing Terms
+
+This License constitutes the terms governing the use, modification, and distribution of the Software.
+
+If any provision is found unenforceable, the remaining provisions shall remain in effect.
+
+---
+
+# 数字龙泉非商业开源许可证（DL-NCOSL）
+
+**版本 1.0**
+
+版权所有 (c) 2026 ZBSN_1302
+
+保留所有权利。
+
+## 第一条：定义
+
+本许可证中：
+
+- **软件**：指本项目发布的所有源代码、脚本、模型、素材、文档、配置文件及其他相关内容。
+- **衍生作品**：指对本软件进行修改、改编、翻译、扩展或其他二次开发形成的作品。
+- **商业用途**：指以商业利益或金钱报酬为主要目的的使用行为，包括但不限于出售、收费授权、付费服务及商业部署。
+- **源代码**：指用于理解、修改和维护软件的首选形式。
+
+## 第二条：授权范围
+
+在遵守本许可证全部条款的前提下，版权所有者授予使用者全球范围内、免版税、非独占且不可转让的授权，允许：
+
+1. 将本软件用于个人、教育及学术研究。
+2. 学习、研究和修改本软件。
+3. 以非商业目的发布原始版本或修改版本。
+4. 创建和发布衍生作品，但必须遵守本许可证的全部要求。
+
+## 第三条：禁止事项
+
+未经版权所有者事先书面许可，任何人不得：
+
+1. 将本软件或其衍生作品用于商业用途。
+2. 发布闭源衍生作品。
+3. 发布修改版本时隐瞒、扣留或拒绝提供对应的完整源代码。
+4. 删除或篡改原始版权声明、作者署名或许可证文本。
+5. 使用与本许可证相冲突的条款重新授权本软件或其衍生作品。
+
+## 第四条：源代码公开义务
+
+任何对本软件进行修改、改编或扩展的使用者，必须遵守：
+
+1. 在分发或公开提供修改版本时，提供对应的完整源代码。
+2. 通过网络服务向公众提供修改版本时，必须公开该版本对应的源代码，包括自行作出的修改。
+3. 所有衍生作品必须继续遵守本许可证。
+4. 必须明确标注对原始项目所作的重要修改。
+
+## 第五条：署名要求
+
+重新发布本软件或其衍生作品时，必须：
+
+1. 保留原始版权声明。
+2. 附带本许可证的完整文本。
+3. 明确标注原始项目名称及作者。
+4. 明确说明是否对原始项目进行了修改。
+
+## 第六条：第三方组件
+
+本软件中包含或使用的第三方库、素材、工具及其他组件，可能受到各自独立许可证的约束。
+
+本许可证不取代、不覆盖第三方组件原有的许可证条款。
+
+## 第七条：免责声明
+
+本软件按“现状”（AS IS）提供，不提供任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及不侵权担保。
+
+在法律允许的最大范围内，版权所有者不对因使用本软件而产生的任何索赔、损失或其他责任承担责任。
+
+## 第八条：授权终止
+
+任何违反本许可证条款的行为，将自动导致本许可证授予的使用权限终止。
+
+授权终止后，使用者必须停止所有依据本许可证获得授权的活动，除非版权所有者书面恢复相关授权。
+
+## 第九条：额外授权
+
+版权所有者有权通过书面形式授予额外权限或特殊例外。
+
+任何商业用途均须事先取得版权所有者明确的书面授权。
+
+## 第十条：其他条款
+
+本许可证构成管理本软件使用、修改及分发行为的授权条款。
+
+如本许可证的任何条款被认定为无效或不可执行，其余条款仍然有效。
+
+---
+
+**Project:** Digital Longquan / 数字龙泉
+
+**Author:** ZBSN_1302
+
+**License:** DL-NCOSL Version 1.0
+
+**Commercial Licensing:** Contact the copyright holder for written permission.
+
+**商业授权：** 如需商业使用，请事先联系版权所有者取得书面授权。
