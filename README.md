@@ -1,13 +1,13 @@
 # 🏫 数字龙泉 | Digital Longquan
 
-**唐山市龙泉中学数字孪生重建项目**  
+**唐山市龙泉中学数字孪生重建项目**\
 **Digital Twin Reconstruction Project of Tangshan Longquan Middle School**
 
-<p align="center">
-  <strong>Reconstructing Reality in a Digital World.</strong>
-  <br/>
-  在数字世界中重现真实校园。
-</p>
+\<p align="center">\
+&#x20; \<strong>Reconstructing Reality in a Digital World.\</strong>\
+&#x20; \<br/>\
+&#x20; 在数字世界中重现真实校园。\
+\</p>
 
 ---
 
@@ -27,19 +27,19 @@ Our goal is to create a realistic, maintainable, and extensible digital represen
 
 ## 🎯 项目目标 | Project Objectives
 
-- **真实还原 | Realistic Reconstruction**  
+- **真实还原 | Realistic Reconstruction**\
   尽可能准确地还原校园建筑外观、结构及环境。
 
-- **高精度建模 | High-Precision Modeling**  
+- **高精度建模 | High-Precision Modeling**\
   注重建筑细节、材质、纹理及空间比例。
 
-- **数字孪生 | Digital Twin**  
+- **数字孪生 | Digital Twin**\
   建立真实校园与数字模型之间的对应关系。
 
-- **沉浸式体验 | Immersive Experience**  
+- **沉浸式体验 | Immersive Experience**\
   探索高质量三维场景展示与沉浸式视觉体验。
 
-- **开放协作 | Open Collaboration**  
+- **开放协作 | Open Collaboration**\
   通过 GitHub 管理项目资料、模型及开发文档。
 
 ## 🏗️ 重建范围 | Reconstruction Scope
@@ -47,7 +47,7 @@ Our goal is to create a realistic, maintainable, and extensible digital represen
 项目计划覆盖整个校园，包括但不限于：
 
 | 模块 Module | 内容 Description |
-|---|---|
+| - | - |
 | 校园整体布局 Campus Layout | 校园平面布局、道路及区域划分 |
 | 校门与围墙 Entrance & Walls | 校园大门、围墙及周边设施 |
 | 教学楼 Academic Buildings | 建筑外观、结构及立面细节 |
@@ -59,7 +59,7 @@ Our goal is to create a realistic, maintainable, and extensible digital represen
 ## 🛠️ 技术栈 | Technology Stack
 
 | 技术 | 用途 |
-|---|---|
+| - | - |
 | Blender | 三维建模与场景构建 |
 | MCP | 外部工具交互及建模工作流 |
 | Git | 版本管理 |
@@ -108,13 +108,21 @@ Digital_Longquan/
 项目采用分阶段开发模式。
 
 - [ ] 第一阶段：资料收集与整理
+
 - [ ] 第二阶段：校园平面图与空间布局确认
+
 - [ ] 第三阶段：校园整体基础模型
+
 - [ ] 第四阶段：教学楼高精度建模
+
 - [ ] 第五阶段：教室室内场景建模
+
 - [ ] 第六阶段：校园环境与附属设施
+
 - [ ] 第七阶段：材质、光照与真实感渲染
+
 - [ ] 第八阶段：整体整合与质量验收
+
 - [ ] 第九阶段：数字孪生成果展示
 
 **Project Status:** Early Development
@@ -128,10 +136,15 @@ Digital_Longquan/
 贡献方向包括：
 
 - Blender 三维建模
+
 - 建筑结构与场景设计
+
 - 材质与纹理制作
+
 - 参考资料整理
+
 - 技术文档编写
+
 - 项目测试与质量检查
 
 参与贡献前，请阅读 `CONTRIBUTING.md` 和项目许可证。
@@ -145,14 +158,19 @@ Digital_Longquan/
 本项目允许：
 
 - 个人学习与研究
+
 - 非商业用途使用
+
 - 修改与扩展项目
+
 - 在遵守许可证要求的前提下发布修改版本
 
 本项目禁止：
 
 - 未经授权的商业使用
+
 - 发布闭源衍生作品
+
 - 违反源代码公开义务的再分发
 
 所有衍生作品必须遵守项目许可证。
@@ -173,18 +191,18 @@ Digital Longquan is an independent digital reconstruction project.
 
 ## 📬 联系与交流 | Contact
 
-**Project:** Digital Longquan  
-**Author:** ZBSN_1302  
-**GitHub:** https://github.com/ZBSN1302/Digital_Longquan
+**Project:** Digital Longquan\
+**Author:** ZBSN_1302\
+**GitHub:** [https://github.com/ZBSN1302/Digital_Longquan](https://github.com/ZBSN1302/Digital_Longquan)
 
 欢迎通过 GitHub Issues 提交问题、建议及项目改进意见。
 
 ---
 
-<p align="center">
-  <strong>Digital Longquan</strong>
-  <br/>
-  Reconstructing Reality in a Digital World.
-  <br/>
-  <sub>数字化校园 · 数字孪生 · 高精度三维重建</sub>
-</p>
+\<p align="center">\
+&#x20; \<strong>Digital Longquan\</strong>\
+&#x20; \<br/>\
+&#x20; Reconstructing Reality in a Digital World.\
+&#x20; \<br/>\
+&#x20; \<sub>数字化校园 · 数字孪生 · 高精度三维重建\</sub>\
+\</p>
